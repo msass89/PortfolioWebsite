@@ -35,20 +35,31 @@ document.addEventListener("DOMContentLoaded", function () {
   // set up the project items in the gallery
   const projects = [
     new Project(
-      "web", 
-      "img/self_service_portal.png", 
-      "Screenshot of Self-Service-Portal", 
-      "Self-Service-Portal", 
-      "A multi-tenancy SaaS fullstack-project build with ASP.NET Razor Pages. Currently in development. Live-demo on Azure.", 
-      "https://github.com/msass89/Self-Service-Portal",
+      "web",
+      "img/skillsnap_screenshot.png",
+      "Screenshot of Skill-Snap-App",
+      "Skill Snap",
+      "A .Net full-stack web application integrating an server side WebApi with Blazor WebAssembly on front-end.",
+      "https://github.com/msass89/SkillSnap",
       "GitHub",
-      [".NET", "Razor Pages"], 
-      "2026-07-15"),
+      [".NET", "Blazor"],
+      "2026-18-11"
+    ),
+    // new Project(
+    //   "web", 
+    //   "img/self_service_portal.png", 
+    //   "Screenshot of Self-Service-Portal", 
+    //   "Self-Service-Portal", 
+    //   "A multi-tenancy SaaS fullstack-project build with ASP.NET Razor Pages. Currently in development. Live-demo on Azure.", 
+    //   "https://github.com/msass89/Self-Service-Portal",
+    //   "GitHub",
+    //   [".NET", "Razor Pages"], 
+    //   "2026-07-15"),
     new Project("web", 
       "img/InventoryManagementApi.png", 
       "Screenshot of Inventory and Order Management API", 
       "Inventory and Order Management API", 
-      "A RESTful API for managing inventory items and orders using Asp.Net and Swagger. Live-demo on monsterasp.net.", 
+      "An Api for managing inventory items and orders using Asp.Net and Swagger. Live-demo on monsterasp.net.", 
       "https://github.com/msass89/InventoryOrderManagementApi",
       "GitHub",
       [".NET", "Swagger"], 
@@ -119,6 +130,9 @@ document.addEventListener("DOMContentLoaded", function () {
       }
       else if (tech === "Blender") {
         techElement.classList.add("badge", "badge-danger");
+      }
+      else if (tech === "Blazor") {
+        techElement.classList.add("badge", "badge-info");
       }
 
       techElement.innerHTML = `${tech}`;
