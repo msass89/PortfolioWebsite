@@ -1,6 +1,6 @@
 // EmailJS initialization
 (function () {
-  emailjs.init(${{ secrets.EMAIL_KEY }});
+  emailjs.init("NBgCxITLoPlpDM-z5");
 })();
 
 class Project {
