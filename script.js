@@ -213,7 +213,7 @@ document.addEventListener("DOMContentLoaded", function () {
   form.addEventListener("submit", function (event) {
     event.preventDefault();
 
-    emailjs.sendForm("service_swj6m08", "template_of9jjc8", this)
+    emailjs.sendForm("service_isa3sq2", "template_of9jjc8", this)
       .then(function () {
         alert("Nachricht wurde erfolgreich gesendet!");
         form.reset();
