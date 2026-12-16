@@ -222,7 +222,7 @@ document.addEventListener("DOMContentLoaded", function () {
         alert("Fehler beim Senden: " + error.text);
     });
 
-    emailjs.sendForm("service_swj6m08", "template_18chji6", this)
+    emailjs.sendForm("service_isa3sq2", "template_18chji6", this)
         .then(function () {
             alert("Auto-Response wurde erfolgreich gesendet!");
         })
